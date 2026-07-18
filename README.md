@@ -1,2 +1,13 @@
-# Windows-Labs
-Windows 10 and Windows 11 administration, installation, troubleshooting, and configuration projects.
+# Windows Labs
+
+This repository contains Windows administration and troubleshooting projects.
+
+## Planned Projects
+
+- Windows 11 Installation
+- User Account Management
+- BitLocker Configuration
+- Windows Update Troubleshooting
+- Disk Management
+- Event Viewer Investigation
+- Device Manager Troubleshooting
